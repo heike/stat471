@@ -1,0 +1,19 @@
+Package: stat471
+Type: Package
+Title: Data sets for Stat 471 at UNL
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Heike", "Hofmann",
+      email = "hhofmann4@unl.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: The datasets in the package serve as example datasets in the 
+    class on "Analysis of Messy Data". 
+License: CC BY 4.0
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 3.5)
+RoxygenNote: 7.3.2
